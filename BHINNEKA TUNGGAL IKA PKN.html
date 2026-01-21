@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhinneka Tunggal Ika - Persatuan dalam Keberagaman</title>
+    <style>
+        /* CSS Sederhana & Responsif */
+        :root {
+            --merah: #ce1126;
+            --putih: #ffffff;
+            --abu: #f4f4f4;
+            --hitam: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--hitam);
+            background-color: var(--putih);
+        }
+
+        header {
+            background-color: var(--merah);
+            color: var(--putih);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid #a00d1d;
+        }
+
+        nav {
+            background: var(--hitam);
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            padding: 0.5rem;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: var(--merah);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+            padding-top: 60px; /* Offset untuk navigasi */
+        }
+
+        h2 {
+            color: var(--merah);
+            border-left: 5px solid var(--merah);
+            padding-left: 10px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 1rem;
+        }
+
+        .card {
+            background: var(--abu);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-top: 4px solid var(--merah);
+        }
+
+        footer {
+            background: var(--hitam);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .cta {
+            background: var(--merah);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            nav { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bhinneka Tunggal Ika</h1>
+    <p>Berbeda-beda Tetapi Tetap Satu Jua</p>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#sejarah">Sejarah</a>
+    <a href="#keberagaman">Keberagaman</a>
+    <a href="#penerapan">Penerapan</a>
+</nav>
+
+<div class="container">
+
+    <section id="beranda">
+        <h2>Selamat Datang</h2>
+        <p><strong>Bhinneka Tunggal Ika</strong> adalah semboyan bangsa Indonesia yang tertulis pada lambang negara, Garuda Pancasila. Frasa ini mengajarkan kita bahwa meski Indonesia adalah negara kepulauan dengan ribuan perbedaan, kita tetap merupakan satu kesatuan yang utuh.</p>
+        <blockquote>"Persatuan bukan berarti kita harus sama, tapi bagaimana kita berjalan bersama di tengah perbedaan."</blockquote>
+    </section>
+
+    <section id="sejarah">
+        <h2>Sejarah Semboyan</h2>
+        <p>Semboyan ini berasal dari kitab kuno <strong>Kakawin Sutasoma</strong> karya <strong>Empu Tantular</strong> yang ditulis pada abad ke-14 masa Kerajaan Majapahit. Kalimat lengkapnya adalah <em>"Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa"</em>.</p>
+        <p>Pada masa kemerdekaan, para pendiri bangsa (Founding Fathers) memilih semboyan ini untuk mempersatukan rakyat dari Sabang sampai Merauke. Secara resmi, semboyan ini dicengkeram erat oleh kaki <strong>Burung Garuda Pancasila</strong> sebagai simbol kekuatan dalam persatuan.</p>
+    </section>
+
+    <section id="keberagaman">
+        <h2>Kekayaan Keberagaman Indonesia</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Suku & Budaya</h3>
+                <p>Indonesia memiliki lebih dari 1.300 suku bangsa seperti Jawa, Sunda, Batak, Dayak, hingga Papua.</p>
+            </div>
+            <div class="card">
+                <h3>Agama</h3>
+                <p>Ada 6 agama resmi dan berbagai aliran kepercayaan yang hidup berdampingan secara damai.</p>
+            </div>
+            <div class="card">
+                <h3>Bahasa</h3>
+                <p>Terdapat lebih dari 700 bahasa daerah, namun kita disatukan oleh Bahasa Indonesia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="penerapan">
+        <h2>Penerapan dalam Kehidupan</h2>
+        <ul>
+            <li><strong>Toleransi:</strong> Menghormati teman yang sedang beribadah meskipun berbeda keyakinan.</li>
+            <li><strong>Gotong Royong:</strong> Bekerja sama membersihkan lingkungan tanpa membedakan status sosial.</li>
+            <li><strong>Musyawarah:</strong> Menghargai pendapat orang lain dalam diskusi kelas untuk mencapai mufakat.</li>
+            <li><strong>Keadilan:</strong> Berteman dengan siapa saja tanpa memandang asal usul suku atau ras.</li>
+        </ul>
+    </section>
+
+    <section>
+        <div class="cta">
+            <h2>Mari Jaga Persatuan!</h2>
+            <p>Keberagaman adalah kekayaan, bukan pemisah. Mari kita jadikan perbedaan sebagai kekuatan untuk membangun Indonesia yang lebih maju dan damai. Di tangan generasi muda, semangat Bhinneka Tunggal Ika harus tetap menyala.</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2024 Kampanye Budaya Nusantara - Mempererat Persatuan Indonesia</p>
+</footer>
+
+</body>
+</html>
